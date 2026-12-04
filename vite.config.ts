@@ -7,4 +7,9 @@ export default defineConfig({
     port: 3000,
     open: true,
   },
+  preview: {
+    host: '0.0.0.0',
+    port: Number(process.env.PORT) || 3002,
+    allowedHosts: true,
+  },
 });
